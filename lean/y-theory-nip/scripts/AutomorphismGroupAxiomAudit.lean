@@ -1,0 +1,56 @@
+import YTheoryNIP.AutomorphismGroup
+
+open scoped YTheoryNIP.AutomorphismGroup
+
+set_option pp.universes true
+
+#check YTheoryNIP.AutomorphismGroup.surjective_iff
+#check YTheoryNIP.AutomorphismGroup.assemble_apply
+#check YTheoryNIP.AutomorphismGroup.automorphismMulEquiv
+#check YTheoryNIP.AutomorphismGroup.order_tendsto_iff
+#check YTheoryNIP.AutomorphismGroup.linear_tendsto_iff
+#check YTheoryNIP.AutomorphismGroup.assemble_tendsto_iff
+#check YTheoryNIP.AutomorphismGroup.ball_tendsto_iff
+#check YTheoryNIP.AutomorphismGroup.ballAutomorphismGroupIso
+#check YTheoryNIP.AutomorphismGroup.automorphismGroupIso
+#check YTheoryNIP.AutomorphismGroup.cor_automorphism_group
+#check YTheoryNIP.AutomorphismGroup.cor_automorphism_group_symm_apply
+#synth IsTopologicalGroup (YTheoryNIP.AutomorphismGroup.Factors ℕ ℝ)
+#synth IsTopologicalGroup (YTheoryNIP.AutomorphismGroup.BallAut ℝ)
+
+#print axioms YTheoryNIP.EmbeddingNormalForm.theorem3_13
+#print axioms YTheoryNIP.EmbeddingNormalForm.data_unique
+#print axioms YTheoryNIP.ElementaryCellMap.orderStructureIso
+#print axioms YTheoryNIP.AutomorphismGroup.signGroup
+#print axioms YTheoryNIP.AutomorphismGroup.signTopology
+#print axioms YTheoryNIP.AutomorphismGroup.signTopologicalGroup
+#print axioms YTheoryNIP.AutomorphismGroup.orderGroup
+#print axioms YTheoryNIP.AutomorphismGroup.orderTopology
+#print axioms YTheoryNIP.AutomorphismGroup.order_tendsto_iff
+#print axioms YTheoryNIP.AutomorphismGroup.orderTopologicalGroup
+#print axioms YTheoryNIP.AutomorphismGroup.linearTopology
+#print axioms YTheoryNIP.AutomorphismGroup.linear_tendsto_iff
+#print axioms YTheoryNIP.AutomorphismGroup.linearTopologicalGroup
+#print axioms YTheoryNIP.AutomorphismGroup.ballAutomorphism
+#print axioms YTheoryNIP.AutomorphismGroup.ballAutomorphismEquiv
+#print axioms YTheoryNIP.AutomorphismGroup.ballAutomorphism_mul_apply
+#print axioms YTheoryNIP.AutomorphismGroup.orderElementary
+#print axioms YTheoryNIP.AutomorphismGroup.coordinateAxes_dense
+#print axioms YTheoryNIP.AutomorphismGroup.surjective_iff
+#print axioms YTheoryNIP.AutomorphismGroup.assemble
+#print axioms YTheoryNIP.AutomorphismGroup.assemble_apply
+#print axioms YTheoryNIP.AutomorphismGroup.automorphismMulEquiv
+#print axioms YTheoryNIP.AutomorphismGroup.signedRow_dist_sq
+#print axioms YTheoryNIP.AutomorphismGroup.signedRow_dist_of_ne
+#print axioms YTheoryNIP.AutomorphismGroup.signedRow_dist_of_opposite
+#print axioms YTheoryNIP.AutomorphismGroup.assemble_tendsto_iff
+#print axioms YTheoryNIP.AutomorphismGroup.automorphismGroupIso
+#print axioms YTheoryNIP.AutomorphismGroup.ballGroup
+#print axioms YTheoryNIP.AutomorphismGroup.ballTopology
+#print axioms YTheoryNIP.AutomorphismGroup.ball_tendsto_iff
+#print axioms YTheoryNIP.AutomorphismGroup.ballAutomorphism_tendsto_iff
+#print axioms YTheoryNIP.AutomorphismGroup.ballAutomorphismGroupIso
+#print axioms YTheoryNIP.AutomorphismGroup.ball_mul_apply
+#print axioms YTheoryNIP.AutomorphismGroup.ballTopologicalGroup
+#print axioms YTheoryNIP.AutomorphismGroup.cor_automorphism_group
+#print axioms YTheoryNIP.AutomorphismGroup.cor_automorphism_group_symm_apply

@@ -1,0 +1,77 @@
+import YTheoryNIP.SuccessorInclusion
+
+/-! Relabeling, Lemma 3.7 with the classical ultrapower input, and its Step 3 application. -/
+
+#print axioms YTheoryNIP.UltrapowerMaps.mapIsometryEquiv
+#print axioms YTheoryNIP.UltrapowerMaps.mapIsometryEquiv_diagonal
+
+#print axioms YTheoryNIP.AddHilbertSummand.picture
+#print axioms YTheoryNIP.AddHilbertSummand.picture_diagonal
+#print axioms YTheoryNIP.AddHilbertSummand.picture_norm_sq
+
+#print axioms YTheoryNIP.OrderPresentation.exists_successor
+#print axioms YTheoryNIP.OrderPresentation.succOrderOfModelsNat
+
+#print axioms YTheoryNIP.CoordinatePowerRelabel.germCongr
+#print axioms YTheoryNIP.CoordinatePowerRelabel.indexed_orthonormal
+#print axioms YTheoryNIP.CoordinatePowerRelabel.spanIso
+#print axioms YTheoryNIP.CoordinatePowerRelabel.spanIso_axis
+#print axioms YTheoryNIP.CoordinatePowerRelabel.complementIso
+#print axioms YTheoryNIP.CoordinatePowerRelabel.hilbertRelabel
+#print axioms YTheoryNIP.CoordinatePowerRelabel.hilbertRelabel_axis
+
+#print axioms YTheoryNIP.OrderPowerRelabel.columnGerms
+#print axioms YTheoryNIP.OrderPowerRelabel.relabelColumns
+#print axioms YTheoryNIP.OrderPowerRelabel.relabelColumns_val
+#print axioms YTheoryNIP.OrderPowerRelabel.hilbertOrderIso
+#print axioms YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_row
+#print axioms YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_col
+#print axioms YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_q
+#print axioms YTheoryNIP.OrderPowerRelabel.orderRelabel
+#print axioms YTheoryNIP.OrderPowerRelabel.sumPowerIso
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso
+#print axioms YTheoryNIP.OrderPowerRelabel.constIndex
+#print axioms YTheoryNIP.OrderPowerRelabel.constIndex_covBy
+#print axioms YTheoryNIP.OrderPowerRelabel.constIndex_chain
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_row
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_col
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_bot_col
+#print axioms YTheoryNIP.OrderPowerRelabel.fullEquiv_of_orderPowerIso
+
+#print axioms YTheoryNIP.StepThree.fullIso_row
+#print axioms YTheoryNIP.StepThree.fullIso_col
+#print axioms YTheoryNIP.StepThree.fullIso_bot_col
+
+#print axioms YTheoryNIP.SuccessorInclusion.fullQ_nat
+#print axioms YTheoryNIP.SuccessorInclusion.naturalCoordinates
+#print axioms YTheoryNIP.SuccessorInclusion.naturalCoordinates_val
+#print axioms YTheoryNIP.SuccessorInclusion.nat_full_equivalent
+#print axioms YTheoryNIP.SuccessorInclusion.full_equivalent_of_orderPowerIso
+#print axioms YTheoryNIP.SuccessorInclusion.full_equivalent_concrete_of_orderPowerIso
+#print axioms YTheoryNIP.SuccessorInclusion.full_equivalent_modelsNat_of_orderPowerIso
+#print axioms YTheoryNIP.SuccessorInclusion.axis
+#print axioms YTheoryNIP.SuccessorInclusion.initialIsometry
+#print axioms YTheoryNIP.SuccessorInclusion.initialIsometry_axis
+#print axioms YTheoryNIP.SuccessorInclusion.initialIsometry_diagonal
+#print axioms YTheoryNIP.SuccessorInclusion.initialIsometry_isElementary
+#print axioms YTheoryNIP.SuccessorInclusion.concreteInitialLinear
+#print axioms YTheoryNIP.SuccessorInclusion.concreteInitialLinear_row
+#print axioms YTheoryNIP.SuccessorInclusion.concreteInitialLinear_col
+#print axioms YTheoryNIP.SuccessorInclusion.concreteInitial_val
+#print axioms YTheoryNIP.SuccessorInclusion.concreteInitial
+#print axioms YTheoryNIP.SuccessorInclusion.concreteInitial_modelsNat_of_orderPowerIso
+#print axioms YTheoryNIP.SuccessorInclusion.stepThree_of_orderPowerIso
+#print axioms YTheoryNIP.SuccessorInclusion.stepThree_modelsNat_of_orderPowerIso
+
+set_option pp.universes true
+
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso
+#check YTheoryNIP.OrderPowerRelabel.constIndex_chain
+#check YTheoryNIP.OrderPowerRelabel.fullEquiv_of_orderPowerIso
+#check YTheoryNIP.SuccessorInclusion.naturalCoordinates
+#check YTheoryNIP.SuccessorInclusion.full_equivalent_modelsNat_of_orderPowerIso
+#check YTheoryNIP.SuccessorInclusion.initialIsometry_axis
+#check YTheoryNIP.SuccessorInclusion.initialIsometry_diagonal
+#check YTheoryNIP.SuccessorInclusion.initialIsometry_isElementary
+#check YTheoryNIP.SuccessorInclusion.concreteInitial_modelsNat_of_orderPowerIso
+#check YTheoryNIP.SuccessorInclusion.stepThree_modelsNat_of_orderPowerIso

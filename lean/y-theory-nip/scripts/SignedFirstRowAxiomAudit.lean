@@ -1,0 +1,50 @@
+import YTheoryNIP.SignedFirstRowDistance
+
+open YTheoryNIP.IntrinsicFormula
+
+#check uniformlyDefinable_signedFirstRowInf
+#check uniformlyDefinable_signedFirstRowSup
+#check uniformlyDefinable_signedFirstRowHilbertDistance
+#check uniformlyDefinable_signedFirstRowBanachDistance
+#check signedFirstRowHilbertDistancePredicate_decode
+#check signedFirstRowBanachDistancePredicate_decode
+#check signedFirstRowHilbertDistance_ofBanach
+#check signedFirstRowBanachDistance_ofBanach
+#check signedFirstRowHilbertDistance_zero_iff
+#check signedFirstRowBanachDistance_zero_iff
+
+#print axioms SignedFirstRow
+#print axioms signedFirstRowPredicate
+#print axioms signedFirstRowPredicate_definable
+#print axioms signedFirstRowPredicate_on_edge
+#print axioms uniformlyDefinable_signedFirstRowSup
+#print axioms concrete_signedFirstRow_iff
+#print axioms signedFirstRowInf_eq
+#print axioms uniformlyDefinable_signedFirstRowInf
+#print axioms signedFirstRowNonempty
+#print axioms firstRowHilbertPairDist
+#print axioms firstRowHilbertPairDist_le
+#print axioms signedFirstRowHilbertDistance
+#print axioms signedFirstRowHilbertDistance_eq_penalty
+#print axioms signedFirstRowHilbertDistancePredicate
+#print axioms uniformlyDefinable_signedFirstRowHilbertDistance
+#print axioms signedFirstRowHilbertDistancePredicate_decode
+#print axioms signedFirstRowBanachDistance
+#print axioms signedFirstRowBanachDistancePredicate
+#print axioms uniformlyDefinable_signedFirstRowBanachDistance
+#print axioms signedFirstRowBanachDistancePredicate_decode
+#print axioms signedFirstRowSet
+#print axioms mem_signedFirstRowSet_iff
+#print axioms isClosed_signedFirstRowSet
+#print axioms signedFirstRowBanachDistance_infDist
+#print axioms signedFirstRowHilbertDistance_infDist
+#print axioms mem_concrete_signedFirstRowSet_iff
+#print axioms signedFirstRowInBanach
+#print axioms signedFirstRowInHilbert
+#print axioms firstRowHilbertPairDist_ofBanach
+#print axioms signedFirstRowHilbertDistance_ofBanach
+#print axioms signedFirstRowBanachDistance_ofBanach
+#print axioms isClosed_signedFirstRowInBanach
+#print axioms isClosed_signedFirstRowInHilbert
+#print axioms signedFirstRowBanachDistance_zero_iff
+#print axioms signedFirstRowHilbertDistance_zero_iff

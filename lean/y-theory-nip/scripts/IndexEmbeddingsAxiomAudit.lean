@@ -1,0 +1,49 @@
+import YTheoryNIP.IndexEmbeddings
+
+set_option pp.universes true
+
+#check YTheoryNIP.DiscreteOrderTheory.sameType_of_preserves_bot_succ
+#check YTheoryNIP.DiscreteOrderTheory.elementaryOfPreservesBotSucc
+#check YTheoryNIP.IndexEmbeddingBlocks.related_map_iff
+#check YTheoryNIP.IndexEmbeddingBlocks.range_block
+#check YTheoryNIP.IndexEmbeddingBlocks.map_initial_chain
+#check YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings
+#check YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings_at
+#check YTheoryNIP.IndexEmbeddingBlocks.at_apply_initial
+#check YTheoryNIP.IndexEmbeddingBlocks.at_apply_block
+#check YTheoryNIP.IndexEmbeddingBlocks.at_extract_block
+#check YTheoryNIP.IndexEmbeddingBlocks.banachEmbedding
+#check YTheoryNIP.IndexEmbeddingBlocks.banachEmbedding_val
+#check YTheoryNIP.IndexEmbeddingBlocks.banachBlockMap_banachEmbedding
+
+#print axioms YTheoryNIP.IndexBlocks.decomposition
+#print axioms YTheoryNIP.SpectrumOrders.blockOf_right
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.exists_originCoordinates
+#print axioms YTheoryNIP.DiscreteOrderTheory.sameType_of_preserves_bot_succ
+#print axioms YTheoryNIP.DiscreteOrderTheory.elementaryOfPreservesBotSucc
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.related_iff_bounded
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.related_map_iff
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.BlockMap
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.shiftedMap
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.shiftedMap_initial
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.shiftedMap_atBlock
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.splitEmbedding
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.splitEmbedding_apply
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.maps_initial
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.extract
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.extract_atBlock
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.range_block
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.splitEquiv
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.map_initial_chain
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings_at
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.at_apply_initial
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.at_apply_block
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.at_extract_block
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.apply_block
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.apply_initial
+#print axioms YTheoryNIP.EmbeddingNormalForm.theorem3_13
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.banachEmbedding
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.banachEmbedding_val
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.banachBlockMap
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.banachBlockMap_banachEmbedding

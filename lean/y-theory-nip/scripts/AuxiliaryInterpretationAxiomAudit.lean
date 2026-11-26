@@ -1,0 +1,170 @@
+import YTheoryNIP.AuxiliaryBanachUltraproduct
+import YTheoryNIP.AuxiliaryCarrierReconstruction
+
+#check YTheoryNIP.AuxiliaryLanguage.ballDistance_uniform
+#check YTheoryNIP.AuxiliaryLanguage.restrictedInf_uniform_model
+#check YTheoryNIP.AuxiliaryLanguage.modelBanachStructure
+#check YTheoryNIP.AuxiliaryLanguage.modelFormula_approximation
+set_option pp.universes true in
+#check YTheoryNIP.AuxiliaryLanguage.mapModelBanach_formula
+set_option pp.universes true in
+#check YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary
+set_option pp.universes true in
+#check YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary_apply_val
+#check YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso
+#check YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso_apply_rep
+#check YTheoryNIP.AuxiliaryLanguage.formula_eq_of_global_relabel
+#check YTheoryNIP.AuxiliaryLanguage.eventually_constant_of_nonzero_axis_limit
+
+#print axioms YTheoryNIP.BanachBallRadial.exists_zero_near
+#print axioms YTheoryNIP.BanachBallRadial.penalty_bounds_of_near
+#print axioms YTheoryNIP.BanachBallRadial.excess_eq_zero_iff
+#print axioms YTheoryNIP.BanachBallRadial.norm_project_le
+#print axioms YTheoryNIP.BanachBallRadial.augmentedNorm_sub_project
+#print axioms YTheoryNIP.BanachBallRadial.dist_project_le
+#print axioms YTheoryNIP.BanachBallRadial.penalty_bounds
+#print axioms YTheoryNIP.BanachBallRadial.tendsto_dist_project_zero
+
+#print axioms YTheoryNIP.AuxiliaryLanguage.language
+#print axioms YTheoryNIP.AuxiliaryLanguage.discreteMetric
+#print axioms YTheoryNIP.AuxiliaryLanguage.standard
+#print axioms YTheoryNIP.AuxiliaryLanguage.standard_index_dist
+#print axioms YTheoryNIP.AuxiliaryLanguage.standard_row
+#print axioms YTheoryNIP.AuxiliaryLanguage.standard_col
+#print axioms YTheoryNIP.AuxiliaryLanguage.standard_lt
+#print axioms YTheoryNIP.AuxiliaryLanguage.q_apply
+#print axioms YTheoryNIP.AuxiliaryLanguage.qFormula_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.normFormula_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.q_concrete
+#print axioms YTheoryNIP.AuxiliaryLanguage.concreteIso
+#print axioms YTheoryNIP.AuxiliaryLanguage.ballEquiv
+#print axioms YTheoryNIP.AuxiliaryLanguage.excessFormula_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.penaltyFormula_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.restrictedInf_error
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_uniform_penalty
+#print axioms YTheoryNIP.AuxiliaryLanguage.rawExcess_continuous
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_approximate_radial_witness
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_radial_witness
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBall_nonempty
+#print axioms YTheoryNIP.AuxiliaryLanguage.penaltyFormula_eval_model
+#print axioms YTheoryNIP.AuxiliaryLanguage.restrictedInf_error_model
+#print axioms YTheoryNIP.AuxiliaryLanguage.restrictedInf_uniform_model
+#print axioms YTheoryNIP.AuxiliaryLanguage.ballDistance_uniform
+#print axioms YTheoryNIP.AuxiliaryLanguage.augmentedDist_concrete
+#print axioms YTheoryNIP.AuxiliaryLanguage.augmentedDist_comparison
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBallMetric
+#print axioms YTheoryNIP.AuxiliaryLanguage.model_operation_bound
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBallFunction
+#print axioms YTheoryNIP.AuxiliaryLanguage.operation_dist_bound
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBanachPrestructure
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBanachStructure
+#print axioms YTheoryNIP.AuxiliaryLanguage.liftTerm_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.distanceFormula_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.formula_approximation
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelTerm_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelDistanceFormula_eval
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelFormula_approximation
+#print axioms YTheoryNIP.AuxiliaryLanguage.interpretedElementary
+#print axioms YTheoryNIP.AuxiliaryLanguage.mapModelBanach_formula
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary_apply_val
+#print axioms YTheoryNIP.AuxiliaryLanguage.tendsto_rawExcess
+#print axioms YTheoryNIP.AuxiliaryLanguage.denseRange_modelBallClass
+#print axioms YTheoryNIP.AuxiliaryLanguage.tendsto_modelBallClass_augmentedDist
+#print axioms YTheoryNIP.AuxiliaryLanguage.denseRange_modelBallClass_augmented
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBallMetric_complete
+#print axioms YTheoryNIP.AuxiliaryLanguage.rawInterpretedEmbedding
+#print axioms YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso
+#print axioms YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso_apply_rep
+#print axioms YTheoryNIP.AuxiliaryLanguage.structureIso
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_hilbert_relabel
+#print axioms YTheoryNIP.AuxiliaryLanguage.formula_eq_of_global_relabel
+#print axioms YTheoryNIP.AuxiliaryLanguage.finite_large_axis_coefficients
+#print axioms YTheoryNIP.AuxiliaryLanguage.eventually_constant_of_nonzero_axis_limit
+
+#check YTheoryNIP.AuxiliaryLanguage.completionIsoComplete
+#check YTheoryNIP.AuxiliaryLanguage.powerAxes
+#check YTheoryNIP.AuxiliaryLanguage.axisPowerIso
+#check YTheoryNIP.AuxiliaryLanguage.axisPowerIso_index_rep
+#check YTheoryNIP.AuxiliaryLanguage.axisPowerIso_ball_rep
+#check YTheoryNIP.AuxiliaryLanguage.axisDiagonalElementary
+#check YTheoryNIP.AuxiliaryLanguage.axisDiagonalElementary_index
+#check YTheoryNIP.AuxiliaryLanguage.axisDiagonalElementary_ball
+#check YTheoryNIP.AuxiliaryLanguage.powerAxes_orthonormal
+#check YTheoryNIP.AuxiliaryLanguage.diagonalIndex
+#check YTheoryNIP.AuxiliaryLanguage.exists_diagonal_of_nonzero_power_coefficient
+#check YTheoryNIP.AuxiliaryLanguage.power_coefficient_diagonal
+#check YTheoryNIP.AuxiliaryLanguage.indexSupport
+#check YTheoryNIP.AuxiliaryLanguage.indexSupport_countable
+#check YTheoryNIP.AuxiliaryLanguage.indexSupport_diagonal
+#check YTheoryNIP.AuxiliaryLanguage.formula_eq_of_power_relabel
+#check YTheoryNIP.AuxiliaryLanguage.banach_formula_eq_of_power_relabel
+
+#print axioms YTheoryNIP.AuxiliaryLanguage.completionIsoComplete
+#print axioms YTheoryNIP.AuxiliaryLanguage.powerAxes
+#print axioms YTheoryNIP.AuxiliaryLanguage.axisPowerIso
+#print axioms YTheoryNIP.AuxiliaryLanguage.axisPowerIso_index_rep
+#print axioms YTheoryNIP.AuxiliaryLanguage.axisPowerIso_ball_rep
+#print axioms YTheoryNIP.AuxiliaryLanguage.axisDiagonalElementary
+#print axioms YTheoryNIP.AuxiliaryLanguage.axisDiagonalElementary_index
+#print axioms YTheoryNIP.AuxiliaryLanguage.axisDiagonalElementary_ball
+#print axioms YTheoryNIP.AuxiliaryLanguage.powerAxes_orthonormal
+#print axioms YTheoryNIP.AuxiliaryLanguage.diagonalIndex
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_diagonal_of_nonzero_power_coefficient
+#print axioms YTheoryNIP.AuxiliaryLanguage.power_coefficient_diagonal
+#print axioms YTheoryNIP.AuxiliaryLanguage.indexSupport
+#print axioms YTheoryNIP.AuxiliaryLanguage.indexSupport_countable
+#print axioms YTheoryNIP.AuxiliaryLanguage.indexSupport_diagonal
+#print axioms YTheoryNIP.AuxiliaryLanguage.formula_eq_of_power_relabel
+#print axioms YTheoryNIP.AuxiliaryLanguage.banach_formula_eq_of_power_relabel
+
+#check YTheoryNIP.OrderPowerTypes.SameType.reindex
+#check YTheoryNIP.OrderPowerTypes.realizes_sequence_varying
+#check YTheoryNIP.OrderPowerTypes.Matches.diagonal
+#check YTheoryNIP.OrderPowerTypes.Matches.extend_one
+#check YTheoryNIP.OrderPowerTypes.Matches.extend_countable
+#check YTheoryNIP.OrderPowerTypes.germ_uncountable
+#check YTheoryNIP.AuxiliaryLanguage.exists_hilbert_permutation
+#check YTheoryNIP.AuxiliaryLanguage.supportGraph
+#check YTheoryNIP.AuxiliaryLanguage.SupportMatch
+#check YTheoryNIP.AuxiliaryLanguage.formula_eq_of_countable_match_in_power
+#check YTheoryNIP.AuxiliaryLanguage.formula_eq_of_partial_elementary_match
+#check YTheoryNIP.AuxiliaryLanguage.banach_formula_eq_of_partial_elementary_match
+set_option pp.universes true in
+#check YTheoryNIP.ElementaryUltrapower.exists_elementaryEmbedding
+set_option pp.universes true in
+#check YTheoryNIP.AuxiliaryLanguage.exists_standard_hilbert_order
+#check YTheoryNIP.AuxiliaryLanguage.orbitCoordinates
+#check YTheoryNIP.AuxiliaryLanguage.OrbitCoordinates.hilbertTuple
+#check YTheoryNIP.AuxiliaryLanguage.model_formula_eq_of_partial_elementary_match
+#check YTheoryNIP.AuxiliaryLanguage.model_banach_formula_eq_of_partial_elementary_match
+set_option pp.universes true in
+#check YTheoryNIP.AuxiliaryLanguage.orbitLemma_auxiliary
+set_option pp.universes true in
+#check YTheoryNIP.AuxiliaryLanguage.orbitLemma_banach
+
+#print axioms YTheoryNIP.OrderPowerTypes.SameType.reindex
+#print axioms YTheoryNIP.OrderPowerTypes.realizes_sequence_varying
+#print axioms YTheoryNIP.OrderPowerTypes.Matches.diagonal
+#print axioms YTheoryNIP.OrderPowerTypes.Matches.extend_one
+#print axioms YTheoryNIP.OrderPowerTypes.Matches.extend_countable
+#print axioms YTheoryNIP.OrderPowerTypes.germ_uncountable
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_hilbert_permutation
+#print axioms YTheoryNIP.AuxiliaryLanguage.supportGraph
+#print axioms YTheoryNIP.AuxiliaryLanguage.SupportMatch
+#print axioms YTheoryNIP.AuxiliaryLanguage.formula_eq_of_countable_match_in_power
+#print axioms YTheoryNIP.AuxiliaryLanguage.formula_eq_of_partial_elementary_match
+#print axioms YTheoryNIP.AuxiliaryLanguage.banach_formula_eq_of_partial_elementary_match
+#print axioms YTheoryNIP.ElementaryUltrapower.exists_elementaryEmbedding
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_standard_hilbert_order
+#print axioms YTheoryNIP.AuxiliaryLanguage.orbitCoordinates
+#print axioms YTheoryNIP.AuxiliaryLanguage.OrbitCoordinates.hilbertTuple
+#print axioms YTheoryNIP.AuxiliaryLanguage.model_formula_eq_of_partial_elementary_match
+#print axioms YTheoryNIP.AuxiliaryLanguage.model_banach_formula_eq_of_partial_elementary_match
+#print axioms YTheoryNIP.AuxiliaryLanguage.orbitLemma_auxiliary
+#print axioms YTheoryNIP.AuxiliaryLanguage.orbitLemma_banach
+#print axioms YTheoryNIP.OrderPowerTypes.Matches
+#print axioms YTheoryNIP.OrderPowerTypes.Matches.singleValued
+#print axioms YTheoryNIP.OrderPowerTypes.Matches.swap
+#print axioms YTheoryNIP.AuxiliaryLanguage.HilbertOrderPresentation
+#print axioms YTheoryNIP.AuxiliaryLanguage.OrbitCoordinates

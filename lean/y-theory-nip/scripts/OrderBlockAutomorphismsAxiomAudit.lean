@@ -1,0 +1,54 @@
+import YTheoryNIP.OrderBlockAutomorphisms
+
+open scoped YTheoryNIP.AutomorphismGroup
+
+set_option pp.universes true
+
+#check YTheoryNIP.OrderBlockAutomorphisms.shiftAction_apply
+#check YTheoryNIP.OrderBlockAutomorphisms.mul_shift
+#check YTheoryNIP.OrderBlockAutomorphisms.blockProduct_tendsto_iff
+#check YTheoryNIP.OrderBlockAutomorphisms.assemble_tendsto_iff
+#check YTheoryNIP.OrderBlockAutomorphisms.splitGroupIso
+#check YTheoryNIP.OrderBlockAutomorphisms.exists_originCoordinates
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at_symm_apply
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_order
+#synth IsTopologicalGroup (YTheoryNIP.OrderBlockAutomorphisms.BlockProduct ℕ)
+
+#print axioms YTheoryNIP.IndexBlocks.decomposition
+#print axioms YTheoryNIP.SpectrumOrders.related_map_iff
+#print axioms YTheoryNIP.SpectrumOrders.noninitialBlocksCongr
+#print axioms YTheoryNIP.SpectrumOrders.blockOf_right
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.shiftAction
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.shiftAction_apply
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.mul_shift
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.mul_order
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.atBlock_eq_iff
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.assemble
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.assemble_initial
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.assemble_atBlock
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.fixes_initial
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.blockFactor
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.fiber_translation
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.extract
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.splitMulEquiv
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.blockProductTopology
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.shifts_tendsto_iff
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.blockProduct_tendsto_iff
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.continuous_shiftAction
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.assemble_tendsto_iff
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.splitGroupIso
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.blockProductTopologicalGroup
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.conjugation
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.coordinates
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.coordinates_symm_atBlock
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.coordinates_symm_initial
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.coordinatesAt
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.coordinatesAt_origin
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.exists_originCoordinates
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_symm_apply
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at_symm_apply
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_order

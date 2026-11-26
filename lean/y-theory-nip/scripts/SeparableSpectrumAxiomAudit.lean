@@ -1,0 +1,36 @@
+import YTheoryNIP.SeparableSpectrum
+
+set_option pp.universes true
+
+#check YTheoryNIP.DiscreteOrderTheory.modelsNat_of_discrete
+#check YTheoryNIP.SpectrumOrders.blockOrderOfSum
+#check YTheoryNIP.SpectrumCoding.subset_eq_of_orderIso
+#check YTheoryNIP.SeparableSpectrum.modelClass_eq_iff
+#check YTheoryNIP.SeparableSpectrum.modelClass_presentation
+#check YTheoryNIP.SeparableSpectrum.continuum_le_spectrum
+#check YTheoryNIP.SeparableSpectrum.spectrum_le_continuum
+#check YTheoryNIP.SeparableSpectrum.separable_spectrum
+
+#print axioms YTheoryNIP.DiscreteOrderTheory.modelsNat_of_discrete
+#print axioms YTheoryNIP.IndexBlocks.decomposition_modelsNat
+#print axioms YTheoryNIP.SpectrumOrders.related_map_iff
+#print axioms YTheoryNIP.SpectrumOrders.blockOrderCongr
+#print axioms YTheoryNIP.SpectrumOrders.blockCongr
+#print axioms YTheoryNIP.SpectrumOrders.noninitialBlocksCongr
+#print axioms YTheoryNIP.SpectrumOrders.sum_modelsNat
+#print axioms YTheoryNIP.SpectrumOrders.blockOrderOfSum
+#print axioms YTheoryNIP.SpectrumCoding.codeCountable
+#print axioms YTheoryNIP.SpectrumCoding.markedOrderIso
+#print axioms YTheoryNIP.SpectrumCoding.markedBlockSize
+#print axioms YTheoryNIP.SpectrumCoding.subset_eq_of_orderIso
+#print axioms YTheoryNIP.HilbertDimension.dimension_le_aleph0
+#print axioms YTheoryNIP.Classification.theorem3_9
+#print axioms YTheoryNIP.Classification.Presentation.isometry_iff
+#print axioms YTheoryNIP.SeparableSpectrum.classOf_eq_iff
+#print axioms YTheoryNIP.SeparableSpectrum.modelClass_eq_iff
+#print axioms YTheoryNIP.SeparableSpectrum.modelClass_presentation
+#print axioms YTheoryNIP.SeparableSpectrum.codedPresentation
+#print axioms YTheoryNIP.SeparableSpectrum.codedClass_injective
+#print axioms YTheoryNIP.SeparableSpectrum.continuum_le_spectrum
+#print axioms YTheoryNIP.SeparableSpectrum.spectrum_le_continuum
+#print axioms YTheoryNIP.SeparableSpectrum.separable_spectrum

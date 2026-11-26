@@ -1,0 +1,80 @@
+import YTheoryNIP.EmbeddingNormalForm
+
+set_option pp.universes true
+
+#check YTheoryNIP.ElementaryCoordinateEmbedding.ElementaryOrderMap
+#check YTheoryNIP.ElementaryCoordinateEmbedding.exists_diagonalPosition
+#check YTheoryNIP.ElementaryCoordinateEmbedding.isElementary
+#check YTheoryNIP.ElementaryCoordinateEmbedding.elementary_val
+#check YTheoryNIP.ElementaryCellMap.recoverOrder
+#check YTheoryNIP.ElementaryCellMap.cell_eq
+#check YTheoryNIP.EmbeddingNormalForm.Data
+#check YTheoryNIP.EmbeddingNormalForm.Data.linearMap_val
+#check YTheoryNIP.EmbeddingNormalForm.orderMap
+#check YTheoryNIP.EmbeddingNormalForm.globalSign_pair
+#check YTheoryNIP.EmbeddingNormalForm.kernelMap
+#check YTheoryNIP.EmbeddingNormalForm.forward_val
+#check YTheoryNIP.EmbeddingNormalForm.hilbertElementary
+#check YTheoryNIP.EmbeddingNormalForm.signAutomorphism
+#check YTheoryNIP.EmbeddingNormalForm.theorem3_13
+#check YTheoryNIP.EmbeddingNormalForm.converse
+#check YTheoryNIP.EmbeddingNormalForm.converse_val
+#check YTheoryNIP.EmbeddingNormalForm.converse_bijective
+
+#print axioms YTheoryNIP.CoordinatePositions.Position.append
+#print axioms YTheoryNIP.PowerBackAndForth.relabel_diagonal
+#print axioms YTheoryNIP.PowerBackAndForth.positions_forth
+#print axioms YTheoryNIP.PowerBackAndForth.positions_back
+#print axioms YTheoryNIP.InitialCoordinateEmbedding.includeL2_unit
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.ElementaryOrderMap
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.sameType
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.lt_iff
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.map_covBy
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.map_bot
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.indexEmbedding
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.columnMap
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.coordinateMap
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.coordinateMap_row
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.coordinateMap_col
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.linearMap
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.linearMap_val
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.exists_diagonalPosition
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.linearMap_norm
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.isometry
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.isElementary
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.elementary
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.elementary_val
+#print axioms YTheoryNIP.ElementaryCellMap.cells
+#print axioms YTheoryNIP.ElementaryCellMap.map_succ
+#print axioms YTheoryNIP.ElementaryCellMap.tail
+#print axioms YTheoryNIP.ElementaryCellMap.tail_value
+#print axioms YTheoryNIP.ElementaryCellMap.recoverOrder
+#print axioms YTheoryNIP.ElementaryCellMap.recoverOrder_succ
+#print axioms YTheoryNIP.ElementaryCellMap.recoverOrder_on_tail
+#print axioms YTheoryNIP.ElementaryCellMap.cell_eq
+#print axioms YTheoryNIP.EmbeddingNormalForm.pairVector
+#print axioms YTheoryNIP.EmbeddingNormalForm.pairVector_dense
+#print axioms YTheoryNIP.EmbeddingNormalForm.Sign
+#print axioms YTheoryNIP.EmbeddingNormalForm.Data
+#print axioms YTheoryNIP.EmbeddingNormalForm.Data.linearMap
+#print axioms YTheoryNIP.EmbeddingNormalForm.Data.linearMap_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.signAutomorphism
+#print axioms YTheoryNIP.EmbeddingNormalForm.signAutomorphism_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.hilbertElementary
+#print axioms YTheoryNIP.EmbeddingNormalForm.hilbertElementary_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.recoveredHilbertMap
+#print axioms YTheoryNIP.EmbeddingNormalForm.graphMap
+#print axioms YTheoryNIP.EmbeddingNormalForm.orderMap
+#print axioms YTheoryNIP.EmbeddingNormalForm.graphMap_cell
+#print axioms YTheoryNIP.EmbeddingNormalForm.coordinateSign
+#print axioms YTheoryNIP.EmbeddingNormalForm.globalSign_pair
+#print axioms YTheoryNIP.EmbeddingNormalForm.recoveredHilbertMap_visible
+#print axioms YTheoryNIP.EmbeddingNormalForm.kernelMap
+#print axioms YTheoryNIP.EmbeddingNormalForm.forward
+#print axioms YTheoryNIP.EmbeddingNormalForm.forward_linearMap
+#print axioms YTheoryNIP.EmbeddingNormalForm.forward_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.data_unique
+#print axioms YTheoryNIP.EmbeddingNormalForm.theorem3_13
+#print axioms YTheoryNIP.EmbeddingNormalForm.converse
+#print axioms YTheoryNIP.EmbeddingNormalForm.converse_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.converse_bijective

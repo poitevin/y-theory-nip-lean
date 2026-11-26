@@ -1,0 +1,370 @@
+import YTheoryNIP
+import NormFormula.ModelTheory.YTheorem
+
+set_option pp.universes true
+
+#check YTheoryNIP.AuxiliaryLanguage.modelBanachStructure
+#check YTheoryNIP.AuxiliaryLanguage.ballDistance_uniform
+#check YTheoryNIP.AuxiliaryLanguage.modelFormula_approximation
+#check YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso
+#check YTheoryNIP.DiscreteOrderTheory.realizes_of_truncated_gaps
+#check YTheoryNIP.DiscreteOrderTheory.sameType_iff_truncated_gaps
+#check YTheoryNIP.DiscreteOrderTheory.least_sameType
+#check YTheoryNIP.DiscreteOrderTheory.discrete_orders_elementarily_equivalent
+#check YTheoryNIP.DiscreteOrderTheory.modelsNat_of_discrete
+#check YTheoryNIP.DiscreteOrderTheory.elementaryOfPreservesBotSucc
+#check YTheoryNIP.SpectrumOrders.sum_modelsNat
+#check YTheoryNIP.AuxiliaryLanguage.orbitLemma_auxiliary
+#check YTheoryNIP.AuxiliaryLanguage.orbitLemma_banach
+#check YTheoryNIP.ElementaryUltrapower.exists_elementaryEmbedding
+#check YTheoryNIP.AuxiliaryLanguage.exists_standard_hilbert_order
+#check YTheoryNIP.OrderPowerTypes.Matches.extend_countable
+#check YTheoryNIP.TruncatedGaps.Match.restrict
+#check YTheoryNIP.FormulaApproximation.uniform_formula_approximation
+#check YTheoryNIP.RelativeGapCode.card_code_le
+#check YTheoryNIP.RelativeGapCode.exists_match
+#check YTheoryNIP.HilbertEvaluationCover.hilbert_code
+#check YTheoryNIP.HilbertEvaluationCover.card_code
+#check YTheoryNIP.DeterminedSubsets.determined_subsets_polynomial
+#check YTheoryNIP.FullNIP.uniform_finite_ip_bound
+#check YTheoryNIP.FullNIP.theoryY_nip
+#check YTheoryNIP.IntrinsicGeometry.inf_secondDifference
+#check YTheoryNIP.IntrinsicFormula.eval_hilbertSquareFormula_Y
+#check YTheoryNIP.IntrinsicFormula.norm_comparisons_of_models
+#check YTheoryNIP.IntrinsicFormula.recover_eq_ball
+#check YTheoryNIP.IntrinsicFormula.edge_infDist_of_models
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_restrictedInf
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_restrictedSup
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_banachDistance
+#check YTheoryNIP.CellGraph.realize_thetaCorner
+#check YTheoryNIP.CellGraph.realize_thetaFirstRow
+#check YTheoryNIP.CellGraph.realize_thetaEarlier
+#check YTheoryNIP.CellGraph.realize_recovers_of_offFirstRow
+#check YTheoryNIP.CellGraph.existsUnique_cell_of_recovers
+#check YTheoryNIP.IntrinsicFormula.concreteOrderIso
+#check YTheoryNIP.IntrinsicFormula.interpretedOrder_models
+#check YTheoryNIP.IntrinsicFormula.orderElementaryEmbedding
+#check YTheoryNIP.IntrinsicFormula.translate_agrees
+#check YTheoryNIP.IntrinsicFormula.translate_isomorphism
+#check YTheoryNIP.IntrinsicFormula.intrinsicQuotient_sentence_iff
+#check YTheoryNIP.IntrinsicFormula.interpretedOrder_sentence_iff
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowSup
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowHilbertDistance
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowBanachDistance
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso
+#check YTheoryNIP.OrderPowerRelabel.sumPowerIso
+#check YTheoryNIP.AddHilbertSummand.picture_norm_sq
+#check YTheoryNIP.StepThree.fullIso
+#check YTheoryNIP.OrderPowerRelabel.fullEquiv_of_orderPowerIso
+#check YTheoryNIP.Lemma37.full_elementarilyEquivalent_modelsNat
+#check YTheoryNIP.StepThree.addHilbertSummand_modelsNat
+#check YTheoryNIP.InitialCoordinateEmbedding.concreteElementary_modelsNat
+#check YTheoryNIP.AddHilbertSummand.addHilbertSummand
+#check YTheoryNIP.Classification.theorem3_9
+#check YTheoryNIP.Classification.exists_presentation_of_separable
+#check YTheoryNIP.Classification.theorem3_9_original
+#check YTheoryNIP.Classification.Presentation.baseElementaryOn
+#check YTheoryNIP.Classification.Presentation.baseElementaryOn_apply
+#check YTheoryNIP.Classification.isometry_iff_intrinsic
+#check YTheoryNIP.StepFour.kernelIso
+#check YTheoryNIP.StepFour.kernel_separable
+#check YTheoryNIP.StepFour.interpretedOrderIso
+#check YTheoryNIP.HilbertDimension.lift_dimension_eq_of_iso
+#check YTheoryNIP.HilbertDimension.nonempty_iso_iff_lift
+#check YTheoryNIP.StepOne.stepOne
+#check YTheoryNIP.StepTwo.stepTwo
+#check YTheoryNIP.Lemma37.stepThree_modelsNat
+#check YTheoryNIP.StepFour.stepFour
+#check YTheoryNIP.OrderPresentation.exists_predecessor
+#check YTheoryNIP.IndexBlocks.decomposition_modelsNat
+#check YTheoryNIP.SeparableSpectrum.separable_spectrum
+#check YTheoryNIP.PrimeModel.primeSpace_isPrime
+#check YTheoryNIP.PrimeModel.isPrime_iff
+#check YTheoryNIP.EmbeddingNormalForm.theorem3_13
+#check YTheoryNIP.EmbeddingNormalForm.converse_bijective
+#check YTheoryNIP.PrimeClosure.cor_algebraic_closure
+#check YTheoryNIP.AutomorphismGroup.cor_automorphism_group
+#check YTheoryNIP.AutomorphismGroup.cor_automorphism_group_symm_apply
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at
+#check YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings
+#check YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings_at
+#check YTheoryNIP.QuantifierElimination.UniformQuantifierElimination
+#check YTheoryNIP.QuantifierElimination.theoryY_no_qe
+#check YTheoryNIP.QuantifierElimination.expandedTheory_no_qe
+#check YTheoryNIP.StrictOrderProperty.theoryY_sop
+#check YTheoryNIP.WeakPairLimit.exists_translated_limits
+#check YTheoryNIP.BoundedNormTypes.exists_representation
+#check YTheoryNIP.StrongSeparability.strong_types_classified
+#check YTheoryNIP.BoundedNormTypes.typesIso
+#check YTheoryNIP.BoundedNormTypes.realize_presentation
+#check YTheoryNIP.BoundedNormTypes.typesIso_apply
+#check YTheoryNIP.StrongSeparability.strong_types_criterion_of_isometry
+#check YTheoryNIP.StrongSeparability.strong_types_separation_of_isometry
+#check YTheoryNIP.StrongSeparability.strong_types_coordinates
+#check YTheoryNIP.StrongSeparability.strong_types_orders
+#check YTheoryNIP.StrongSeparability.strong_types_separation
+#check YTheoryNIP.StrongSeparability.concrete_strong
+#check YTheoryNIP.StrongSeparability.concrete_exists_separated_extension
+#check NormFormula.HalfGraph.Y.verified_geometric_conclusions
+#check NormFormula.HalfGraph.Y.normPredicateTranslate_not_isStableOnBounded
+#check YTheoryNIP.DiscreteOrderTheory.quantifierRank
+#check YTheoryNIP.DiscreteOrderTheory.gapMatch_iff_intervals
+#check YTheoryNIP.DiscreteOrderTheory.gapAtLeast
+#check YTheoryNIP.RelativePositions.intervalPoints
+#check YTheoryNIP.RelativePositions.SameData
+#check YTheoryNIP.RelativePositions.class_eq_iff
+#check YTheoryNIP.RelativePositions.SameData.matching
+#check YTheoryNIP.RelativePositions.partition_polynomial
+#check YTheoryNIP.HilbertEvaluationCover.evaluationImage
+#check YTheoryNIP.HilbertEvaluationCover.exists_evaluation_net
+#check YTheoryNIP.AuxiliaryLanguage.mapModelBanach_formula
+#check YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary
+#check YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary_apply_val
+#check YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso_apply_rep
+#check YTheoryNIP.AuxiliaryLanguage.SupportMatch
+#check YTheoryNIP.IntrinsicFormula.eval_qFormula
+#check YTheoryNIP.IntrinsicFormula.eval_hilbertInnerFormula
+#check YTheoryNIP.IntrinsicFormula.norm_square_decomposition_of_models
+#check YTheoryNIP.IntrinsicFormula.parallelogram_of_models
+#check YTheoryNIP.IntrinsicFormula.hilbertInnerValue_recovered
+#check YTheoryNIP.IntrinsicFormula.edgeValue_Y_zero_iff
+#check YTheoryNIP.IntrinsicFormula.quotientElementaryEmbedding
+#check YTheoryNIP.IntrinsicFormula.intrinsicDelta_eq_one_iff
+#check YTheoryNIP.IntrinsicFormula.intrinsicMu_discrete
+#check YTheoryNIP.IntrinsicFormula.intrinsicMu_self
+#check YTheoryNIP.IntrinsicFormula.concreteQuotientIso
+#check YTheoryNIP.CellGraph.realize_columnParameter_of_offFirstRow
+#check YTheoryNIP.CellGraph.realize_leastAccessible_of_offFirstRow
+#check YTheoryNIP.CellGraph.realize_recovers_same_parameter
+#check YTheoryNIP.IntrinsicFormula.mem_concrete_signedFirstRowSet_iff
+#check YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowInf
+#check YTheoryNIP.IntrinsicFormula.signedFirstRowHilbertDistancePredicate_decode
+#check YTheoryNIP.IntrinsicFormula.signedFirstRowBanachDistancePredicate_decode
+#check YTheoryNIP.IntrinsicFormula.signedFirstRowHilbertDistance_ofBanach
+#check YTheoryNIP.IntrinsicFormula.signedFirstRowBanachDistance_ofBanach
+#check YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_row
+#check YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_col
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_row
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_col
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_bot_col
+#check YTheoryNIP.InitialCoordinateEmbedding.concreteLinear_row
+#check YTheoryNIP.InitialCoordinateEmbedding.concreteLinear_col
+#check YTheoryNIP.InitialCoordinateEmbedding.concreteElementary_val
+#check YTheoryNIP.AddHilbertSummand.canonical
+#check YTheoryNIP.AddHilbertSummand.ultrapowerIsometry_diagonal
+#check YTheoryNIP.HilbertCoordinates.exists_absorption
+#check YTheoryNIP.StepThree.baseElementary_val
+#check YTheoryNIP.StepThree.fullElementary_least
+#check YTheoryNIP.PrimeModel.exists_presentation_of_separable
+#check YTheoryNIP.Classification.Presentation.baseElementary_apply
+#check YTheoryNIP.Classification.Presentation.isometry_iff
+#check YTheoryNIP.EmbeddingNormalForm.Data.linearMap_val
+#check YTheoryNIP.EmbeddingNormalForm.converse_val
+#check YTheoryNIP.ElementaryCoordinateEmbedding.elementary
+#check YTheoryNIP.ElementaryCoordinateEmbedding.elementary_val
+#check YTheoryNIP.EmbeddingNormalForm.converse
+#check YTheoryNIP.AutomorphismGroup.ballAutomorphism_tendsto_iff
+#check YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at_symm_apply
+#check YTheoryNIP.IndexEmbeddingBlocks.at_apply_initial
+#check YTheoryNIP.IndexEmbeddingBlocks.at_apply_block
+#check YTheoryNIP.IndexEmbeddingBlocks.at_extract_block
+#check YTheoryNIP.IndexEmbeddingBlocks.map_initial_chain
+#check YTheoryNIP.StrictOrderProperty.sop_of_elementary
+#check YTheoryNIP.StrictOrderProperty.eval_sopFormula
+#check YTheoryNIP.WeakPairLimit.Limits
+#check YTheoryNIP.BoundedNormTypes.Representation
+#check YTheoryNIP.BoundedNormTypes.dist_eq_uniform
+#check YTheoryNIP.StrongSeparability.strong_types_criterion
+#check YTheoryNIP.OrderPowerRelabel.sumRow_rep
+#check YTheoryNIP.OrderPowerRelabel.sumColumn_rep
+#check YTheoryNIP.OrderPowerRelabel.fullRow_rep
+#check YTheoryNIP.OrderPowerRelabel.fullColumn_rep
+#check YTheoryNIP.OrderPowerRelabel.sumPowerIso_row
+#check YTheoryNIP.OrderPowerRelabel.sumPowerIso_column
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso_row
+#check YTheoryNIP.OrderPowerRelabel.fullPowerIso_column
+#check YTheoryNIP.OrderPowerRelabel.relabelColumns_val
+
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelBanachStructure
+#print axioms YTheoryNIP.AuxiliaryLanguage.ballDistance_uniform
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelFormula_approximation
+#print axioms YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso
+#print axioms YTheoryNIP.DiscreteOrderTheory.realizes_of_truncated_gaps
+#print axioms YTheoryNIP.DiscreteOrderTheory.sameType_iff_truncated_gaps
+#print axioms YTheoryNIP.DiscreteOrderTheory.least_sameType
+#print axioms YTheoryNIP.DiscreteOrderTheory.discrete_orders_elementarily_equivalent
+#print axioms YTheoryNIP.DiscreteOrderTheory.modelsNat_of_discrete
+#print axioms YTheoryNIP.DiscreteOrderTheory.elementaryOfPreservesBotSucc
+#print axioms YTheoryNIP.SpectrumOrders.sum_modelsNat
+#print axioms YTheoryNIP.AuxiliaryLanguage.orbitLemma_auxiliary
+#print axioms YTheoryNIP.AuxiliaryLanguage.orbitLemma_banach
+#print axioms YTheoryNIP.ElementaryUltrapower.exists_elementaryEmbedding
+#print axioms YTheoryNIP.AuxiliaryLanguage.exists_standard_hilbert_order
+#print axioms YTheoryNIP.OrderPowerTypes.Matches.extend_countable
+#print axioms YTheoryNIP.TruncatedGaps.Match.restrict
+#print axioms YTheoryNIP.FormulaApproximation.uniform_formula_approximation
+#print axioms YTheoryNIP.RelativeGapCode.card_code_le
+#print axioms YTheoryNIP.RelativeGapCode.exists_match
+#print axioms YTheoryNIP.HilbertEvaluationCover.hilbert_code
+#print axioms YTheoryNIP.HilbertEvaluationCover.card_code
+#print axioms YTheoryNIP.DeterminedSubsets.determined_subsets_polynomial
+#print axioms YTheoryNIP.FullNIP.uniform_finite_ip_bound
+#print axioms YTheoryNIP.FullNIP.theoryY_nip
+#print axioms YTheoryNIP.IntrinsicGeometry.inf_secondDifference
+#print axioms YTheoryNIP.IntrinsicFormula.eval_hilbertSquareFormula_Y
+#print axioms YTheoryNIP.IntrinsicFormula.norm_comparisons_of_models
+#print axioms YTheoryNIP.IntrinsicFormula.recover_eq_ball
+#print axioms YTheoryNIP.IntrinsicFormula.edge_infDist_of_models
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_restrictedInf
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_restrictedSup
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_banachDistance
+#print axioms YTheoryNIP.CellGraph.realize_thetaCorner
+#print axioms YTheoryNIP.CellGraph.realize_thetaFirstRow
+#print axioms YTheoryNIP.CellGraph.realize_thetaEarlier
+#print axioms YTheoryNIP.CellGraph.realize_recovers_of_offFirstRow
+#print axioms YTheoryNIP.CellGraph.existsUnique_cell_of_recovers
+#print axioms YTheoryNIP.IntrinsicFormula.concreteOrderIso
+#print axioms YTheoryNIP.IntrinsicFormula.interpretedOrder_models
+#print axioms YTheoryNIP.IntrinsicFormula.orderElementaryEmbedding
+#print axioms YTheoryNIP.IntrinsicFormula.translate_agrees
+#print axioms YTheoryNIP.IntrinsicFormula.translate_isomorphism
+#print axioms YTheoryNIP.IntrinsicFormula.intrinsicQuotient_sentence_iff
+#print axioms YTheoryNIP.IntrinsicFormula.interpretedOrder_sentence_iff
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowSup
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowHilbertDistance
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowBanachDistance
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso
+#print axioms YTheoryNIP.OrderPowerRelabel.sumPowerIso
+#print axioms YTheoryNIP.AddHilbertSummand.picture_norm_sq
+#print axioms YTheoryNIP.StepThree.fullIso
+#print axioms YTheoryNIP.OrderPowerRelabel.fullEquiv_of_orderPowerIso
+#print axioms YTheoryNIP.Lemma37.full_elementarilyEquivalent_modelsNat
+#print axioms YTheoryNIP.StepThree.addHilbertSummand_modelsNat
+#print axioms YTheoryNIP.InitialCoordinateEmbedding.concreteElementary_modelsNat
+#print axioms YTheoryNIP.AddHilbertSummand.addHilbertSummand
+#print axioms YTheoryNIP.Classification.theorem3_9
+#print axioms YTheoryNIP.Classification.exists_presentation_of_separable
+#print axioms YTheoryNIP.Classification.theorem3_9_original
+#print axioms YTheoryNIP.Classification.Presentation.baseElementaryOn
+#print axioms YTheoryNIP.Classification.Presentation.baseElementaryOn_apply
+#print axioms YTheoryNIP.Classification.isometry_iff_intrinsic
+#print axioms YTheoryNIP.StepFour.kernelIso
+#print axioms YTheoryNIP.StepFour.kernel_separable
+#print axioms YTheoryNIP.StepFour.interpretedOrderIso
+#print axioms YTheoryNIP.HilbertDimension.lift_dimension_eq_of_iso
+#print axioms YTheoryNIP.HilbertDimension.nonempty_iso_iff_lift
+#print axioms YTheoryNIP.StepOne.stepOne
+#print axioms YTheoryNIP.StepTwo.stepTwo
+#print axioms YTheoryNIP.Lemma37.stepThree_modelsNat
+#print axioms YTheoryNIP.StepFour.stepFour
+#print axioms YTheoryNIP.OrderPresentation.exists_predecessor
+#print axioms YTheoryNIP.IndexBlocks.decomposition_modelsNat
+#print axioms YTheoryNIP.SeparableSpectrum.separable_spectrum
+#print axioms YTheoryNIP.PrimeModel.primeSpace_isPrime
+#print axioms YTheoryNIP.PrimeModel.isPrime_iff
+#print axioms YTheoryNIP.EmbeddingNormalForm.theorem3_13
+#print axioms YTheoryNIP.EmbeddingNormalForm.converse_bijective
+#print axioms YTheoryNIP.PrimeClosure.cor_algebraic_closure
+#print axioms YTheoryNIP.AutomorphismGroup.cor_automorphism_group
+#print axioms YTheoryNIP.AutomorphismGroup.cor_automorphism_group_symm_apply
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.cor_index_embeddings_at
+#print axioms YTheoryNIP.QuantifierElimination.UniformQuantifierElimination
+#print axioms YTheoryNIP.QuantifierElimination.theoryY_no_qe
+#print axioms YTheoryNIP.QuantifierElimination.expandedTheory_no_qe
+#print axioms YTheoryNIP.StrictOrderProperty.theoryY_sop
+#print axioms YTheoryNIP.WeakPairLimit.exists_translated_limits
+#print axioms YTheoryNIP.BoundedNormTypes.exists_representation
+#print axioms YTheoryNIP.StrongSeparability.strong_types_classified
+#print axioms YTheoryNIP.BoundedNormTypes.typesIso
+#print axioms YTheoryNIP.BoundedNormTypes.realize_presentation
+#print axioms YTheoryNIP.BoundedNormTypes.typesIso_apply
+#print axioms YTheoryNIP.StrongSeparability.strong_types_criterion_of_isometry
+#print axioms YTheoryNIP.StrongSeparability.strong_types_separation_of_isometry
+#print axioms YTheoryNIP.StrongSeparability.strong_types_coordinates
+#print axioms YTheoryNIP.StrongSeparability.strong_types_orders
+#print axioms YTheoryNIP.StrongSeparability.strong_types_separation
+#print axioms YTheoryNIP.StrongSeparability.concrete_strong
+#print axioms YTheoryNIP.StrongSeparability.concrete_exists_separated_extension
+#print axioms NormFormula.HalfGraph.Y.verified_geometric_conclusions
+#print axioms NormFormula.HalfGraph.Y.normPredicateTranslate_not_isStableOnBounded
+#print axioms YTheoryNIP.DiscreteOrderTheory.quantifierRank
+#print axioms YTheoryNIP.DiscreteOrderTheory.gapMatch_iff_intervals
+#print axioms YTheoryNIP.DiscreteOrderTheory.gapAtLeast
+#print axioms YTheoryNIP.RelativePositions.intervalPoints
+#print axioms YTheoryNIP.RelativePositions.SameData
+#print axioms YTheoryNIP.RelativePositions.class_eq_iff
+#print axioms YTheoryNIP.RelativePositions.SameData.matching
+#print axioms YTheoryNIP.RelativePositions.partition_polynomial
+#print axioms YTheoryNIP.HilbertEvaluationCover.evaluationImage
+#print axioms YTheoryNIP.HilbertEvaluationCover.exists_evaluation_net
+#print axioms YTheoryNIP.AuxiliaryLanguage.mapModelBanach_formula
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary
+#print axioms YTheoryNIP.AuxiliaryLanguage.modelInterpretedElementary_apply_val
+#print axioms YTheoryNIP.AuxiliaryLanguage.interpretedUltraproductIso_apply_rep
+#print axioms YTheoryNIP.AuxiliaryLanguage.SupportMatch
+#print axioms YTheoryNIP.IntrinsicFormula.eval_qFormula
+#print axioms YTheoryNIP.IntrinsicFormula.eval_hilbertInnerFormula
+#print axioms YTheoryNIP.IntrinsicFormula.norm_square_decomposition_of_models
+#print axioms YTheoryNIP.IntrinsicFormula.parallelogram_of_models
+#print axioms YTheoryNIP.IntrinsicFormula.hilbertInnerValue_recovered
+#print axioms YTheoryNIP.IntrinsicFormula.edgeValue_Y_zero_iff
+#print axioms YTheoryNIP.IntrinsicFormula.quotientElementaryEmbedding
+#print axioms YTheoryNIP.IntrinsicFormula.intrinsicDelta_eq_one_iff
+#print axioms YTheoryNIP.IntrinsicFormula.intrinsicMu_discrete
+#print axioms YTheoryNIP.IntrinsicFormula.intrinsicMu_self
+#print axioms YTheoryNIP.IntrinsicFormula.concreteQuotientIso
+#print axioms YTheoryNIP.CellGraph.realize_columnParameter_of_offFirstRow
+#print axioms YTheoryNIP.CellGraph.realize_leastAccessible_of_offFirstRow
+#print axioms YTheoryNIP.CellGraph.realize_recovers_same_parameter
+#print axioms YTheoryNIP.IntrinsicFormula.mem_concrete_signedFirstRowSet_iff
+#print axioms YTheoryNIP.IntrinsicFormula.uniformlyDefinable_signedFirstRowInf
+#print axioms YTheoryNIP.IntrinsicFormula.signedFirstRowHilbertDistancePredicate_decode
+#print axioms YTheoryNIP.IntrinsicFormula.signedFirstRowBanachDistancePredicate_decode
+#print axioms YTheoryNIP.IntrinsicFormula.signedFirstRowHilbertDistance_ofBanach
+#print axioms YTheoryNIP.IntrinsicFormula.signedFirstRowBanachDistance_ofBanach
+#print axioms YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_row
+#print axioms YTheoryNIP.OrderPowerRelabel.hilbertOrderIso_col
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_row
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_col
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_diagonal_bot_col
+#print axioms YTheoryNIP.InitialCoordinateEmbedding.concreteLinear_row
+#print axioms YTheoryNIP.InitialCoordinateEmbedding.concreteLinear_col
+#print axioms YTheoryNIP.InitialCoordinateEmbedding.concreteElementary_val
+#print axioms YTheoryNIP.AddHilbertSummand.canonical
+#print axioms YTheoryNIP.AddHilbertSummand.ultrapowerIsometry_diagonal
+#print axioms YTheoryNIP.HilbertCoordinates.exists_absorption
+#print axioms YTheoryNIP.StepThree.baseElementary_val
+#print axioms YTheoryNIP.StepThree.fullElementary_least
+#print axioms YTheoryNIP.PrimeModel.exists_presentation_of_separable
+#print axioms YTheoryNIP.Classification.Presentation.baseElementary_apply
+#print axioms YTheoryNIP.Classification.Presentation.isometry_iff
+#print axioms YTheoryNIP.EmbeddingNormalForm.Data.linearMap_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.converse_val
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.elementary
+#print axioms YTheoryNIP.ElementaryCoordinateEmbedding.elementary_val
+#print axioms YTheoryNIP.EmbeddingNormalForm.converse
+#print axioms YTheoryNIP.AutomorphismGroup.ballAutomorphism_tendsto_iff
+#print axioms YTheoryNIP.OrderBlockAutomorphisms.cor_order_blocks_at_symm_apply
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.at_apply_initial
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.at_apply_block
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.at_extract_block
+#print axioms YTheoryNIP.IndexEmbeddingBlocks.map_initial_chain
+#print axioms YTheoryNIP.StrictOrderProperty.sop_of_elementary
+#print axioms YTheoryNIP.StrictOrderProperty.eval_sopFormula
+#print axioms YTheoryNIP.WeakPairLimit.Limits
+#print axioms YTheoryNIP.BoundedNormTypes.Representation
+#print axioms YTheoryNIP.BoundedNormTypes.dist_eq_uniform
+#print axioms YTheoryNIP.StrongSeparability.strong_types_criterion
+#print axioms YTheoryNIP.OrderPowerRelabel.sumRow_rep
+#print axioms YTheoryNIP.OrderPowerRelabel.sumColumn_rep
+#print axioms YTheoryNIP.OrderPowerRelabel.fullRow_rep
+#print axioms YTheoryNIP.OrderPowerRelabel.fullColumn_rep
+#print axioms YTheoryNIP.OrderPowerRelabel.sumPowerIso_row
+#print axioms YTheoryNIP.OrderPowerRelabel.sumPowerIso_column
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_row
+#print axioms YTheoryNIP.OrderPowerRelabel.fullPowerIso_column
+#print axioms YTheoryNIP.OrderPowerRelabel.relabelColumns_val

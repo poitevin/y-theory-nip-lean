@@ -1,0 +1,74 @@
+import YTheoryNIP.StrongSeparability
+
+set_option pp.universes true
+
+#check YTheoryNIP.BoundedNormTypes.dist_eq_uniform
+#check YTheoryNIP.BoundedNormTypes.realize_presentation
+#check YTheoryNIP.ScatteredOrders.scattered_iff_countable_cuts
+#check YTheoryNIP.CountableIndexExtension.exists_factor
+#check YTheoryNIP.NormTypeEnvelope.separable_types
+#check YTheoryNIP.NormTypeSeparation.cutType_separated
+#check YTheoryNIP.StrongSeparability.strong_types_criterion
+#check YTheoryNIP.StrongSeparability.strong_types_orders
+#check YTheoryNIP.StrongSeparability.strong_types_separation
+#check YTheoryNIP.StrongSeparability.strong_types_classified
+#check YTheoryNIP.BoundedNormTypes.typesIso
+#check YTheoryNIP.BoundedNormTypes.typesIso_apply
+#check YTheoryNIP.StrongSeparability.strong_types_criterion_of_isometry
+#check YTheoryNIP.StrongSeparability.strong_types_separation_of_isometry
+#check YTheoryNIP.StrongSeparability.strong_types_coordinates
+#check YTheoryNIP.StrongSeparability.concrete_strong
+#check YTheoryNIP.StrongSeparability.concrete_exists_separated_extension
+
+#print axioms YTheoryNIP.BoundedNormTypes.rawProfile
+#print axioms YTheoryNIP.BoundedNormTypes.pointwiseTypes
+#print axioms YTheoryNIP.BoundedNormTypes.pointwiseTypes_range
+#print axioms YTheoryNIP.BoundedNormTypes.Types
+#print axioms YTheoryNIP.BoundedNormTypes.dist_eq_uniform
+#print axioms YTheoryNIP.BoundedNormTypes.profile
+#print axioms YTheoryNIP.BoundedNormTypes.profile_apply
+#print axioms YTheoryNIP.BoundedNormTypes.profile_lipschitz
+#print axioms YTheoryNIP.BoundedNormTypes.realize_ultrapower
+#print axioms YTheoryNIP.BoundedNormTypes.exists_boundedProfile
+#print axioms YTheoryNIP.BoundedNormTypes.typesIso
+#print axioms YTheoryNIP.BoundedNormTypes.realize_presentation
+#print axioms YTheoryNIP.ScatteredOrders.Scattered
+#print axioms YTheoryNIP.ScatteredOrders.realCuts
+#print axioms YTheoryNIP.ScatteredOrders.mem_realCuts
+#print axioms YTheoryNIP.ScatteredOrders.realCuts_injective
+#print axioms YTheoryNIP.ScatteredOrders.rational_copy_of_uncountable_cuts
+#print axioms YTheoryNIP.ScatteredOrders.scattered_iff_countable_cuts
+#print axioms YTheoryNIP.ScatteredOrders.scattered_blocks_iff
+#print axioms YTheoryNIP.CountableIndexExtension.BlockEnvelope
+#print axioms YTheoryNIP.CountableIndexExtension.extendBlocks
+#print axioms YTheoryNIP.CountableIndexExtension.extendBlocks_apply
+#print axioms YTheoryNIP.CountableIndexExtension.Envelope
+#print axioms YTheoryNIP.CountableIndexExtension.canonical
+#print axioms YTheoryNIP.CountableIndexExtension.exists_factor
+#print axioms YTheoryNIP.NormTypeEnvelope.baseElementary
+#print axioms YTheoryNIP.NormTypeEnvelope.baseElementary_val
+#print axioms YTheoryNIP.NormTypeEnvelope.exists_elementary_factor
+#print axioms YTheoryNIP.NormTypeEnvelope.separable_types
+#print axioms YTheoryNIP.NormTypeSeparation.rowBall
+#print axioms YTheoryNIP.NormTypeSeparation.colBall
+#print axioms YTheoryNIP.NormTypeSeparation.test_norm
+#print axioms YTheoryNIP.NormTypeSeparation.cutType
+#print axioms YTheoryNIP.NormTypeSeparation.cutType_separated
+#print axioms YTheoryNIP.NormTypeSeparation.separation_pos
+#print axioms YTheoryNIP.NormTypeSeparation.cutType_injective
+#print axioms YTheoryNIP.StrongSeparability.strong_types_criterion
+#print axioms YTheoryNIP.StrongSeparability.strong_types_orders
+#print axioms YTheoryNIP.StrongSeparability.strong_types_separation
+#print axioms YTheoryNIP.StrongSeparability.strong_types_classified
+#print axioms YTheoryNIP.BoundedNormTypes.typesIso_apply
+#print axioms YTheoryNIP.StrongSeparability.strong_types_criterion_of_isometry
+#print axioms YTheoryNIP.StrongSeparability.strong_types_separation_of_isometry
+#print axioms YTheoryNIP.StrongSeparability.strong_types_coordinates
+#print axioms YTheoryNIP.StrongSeparability.concrete_strong
+#print axioms YTheoryNIP.StrongSeparability.concrete_exists_separated_extension
+#print axioms YTheoryNIP.PrimeOrbits.factor
+#print axioms YTheoryNIP.PrimeOrbits.factor_apply
+#print axioms YTheoryNIP.EmbeddingNormalForm.hilbertSplit
+#print axioms YTheoryNIP.EmbeddingNormalForm.hilbertSplit_zero
+#print axioms YTheoryNIP.Classification.Presentation.l2_separable
+#print axioms YTheoryNIP.Classification.Presentation.withLp_separable
