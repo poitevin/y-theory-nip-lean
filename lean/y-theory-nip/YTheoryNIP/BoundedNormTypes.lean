@@ -164,19 +164,18 @@ theorem typesIso_apply (e : E ≃ₗᵢ[ℝ] F) (p : Types F) (x : Ball E) :
 
 section SeparableRealization
 
-variable [CompleteSpace E] [TopologicalSpace.SeparableSpace E]
-
 private instance (r : ℚ≥0) : Nonempty (RationalNormBall E r) :=
   ⟨rationalBallZero r⟩
 
-private def hulledSeed {U : Ultrafilter (Ball E)} (y : Ball (BanachUltrapower U E))
+private def hulledSeed [TopologicalSpace.SeparableSpace E] {U : Ultrafilter (Ball E)} (y : Ball (BanachUltrapower U E))
     (r : ℚ≥0) : ℕ → RationalNormBall (BanachUltrapower U E) r
   | 0 => if h : r = 1 then h.symm ▸ y else rationalBallZero r
   | n + 1 => BanachBallPower.diagonalElementary U E r (TopologicalSpace.denseSeq (RationalNormBall E r) n)
 
 /-- A bounded norm type is realized in a classified separable extension
 of a separable model, with the original unit ball included elementarily. -/
-theorem realize_presentation (hE : Theory.Models theoryY (banachModel E)) (p : Types E) :
+theorem realize_presentation [CompleteSpace E] [TopologicalSpace.SeparableSpace E]
+    (hE : Theory.Models theoryY (banachModel E)) (p : Types E) :
     ∃ (P : Classification.Presentation)
       (e : ElementaryEmbedding (banachModel.{u,0} E) (banachModel.{0,0} P.Space)) (y : Ball P.Space),
       ∀ x : Ball E, ‖(e (1 : ℚ≥0) x).val + y.val‖ = p.val x := by

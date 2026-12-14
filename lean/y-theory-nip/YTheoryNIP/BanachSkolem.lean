@@ -1,6 +1,7 @@
 import YTheoryNIP.StepOneLinearEmbedding
 import ContinuousLogic.Elementary.LowenheimSkolem
 import Mathlib.Analysis.Normed.Module.TransferInstance
+import Mathlib.Data.NNRat.Encodable
 
 /-! A closed separable elementary hull in the rational Banach-ball language. -/
 

@@ -15,7 +15,7 @@ namespace ContinuousLogic
 noncomputable section
 
 open Set Filter
-open scoped Topology
+open scoped Classical Topology
 
 universe u v w x z
 

@@ -1,4 +1,5 @@
 import ContinuousLogic.Structure
+import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Rational Banach-ball acceptance structure

@@ -1,14 +1,6 @@
-import NormFormula.Analytic.XWeakCompactness
-import NormFormula.Analytic.XYHilbertEquiv
+import NormFormula.Analytic.YSpace
 
-/-!
-# Separability of the constructed spaces
-
-Finite-support vectors prove separability of the real ℓ₂ space underlying
-`Y`. Product homeomorphisms and the established continuous linear
-equivalences then transfer separability to `Y`, `XSpace`, their Hilbert
-models, and the concrete direct sum `XYSpace`.
--/
+/-! Separability of the renormed space `Y` by density of finite heads. -/
 
 namespace NormFormula
 
@@ -41,8 +33,8 @@ theorem continuous_realL2HeadEmbed (k : ℕ) :
 
 /-- Restricting and re-embedding gives the standard finite head. -/
 theorem realL2HeadEmbed_restrict (k : ℕ) (x : RealL2) :
-    realL2HeadEmbed k (fun i ↦ x i) = lpHead (Finset.range k) x := by
-  simp only [realL2HeadEmbed, lpHead, Finset.sum_fin_eq_sum_range]
+    realL2HeadEmbed k (fun i ↦ x i) = (∑ i ∈ Finset.range k, lp.single 2 i (x i) : RealL2) := by
+  simp only [realL2HeadEmbed, Finset.sum_fin_eq_sum_range]
   apply Finset.sum_congr rfl
   intro i hi
   simp [Finset.mem_range.mp hi]
@@ -64,7 +56,7 @@ theorem dense_realL2FiniteHeadRange :
   apply Set.Subset.antisymm
     (closure_minimal (Set.subset_univ _) isClosed_univ)
   intro x hx
-  apply mem_closure_of_tendsto ((tendsto_lpHead x).comp tendsto_finset_range)
+  apply mem_closure_of_tendsto ((lp.hasSum_single (p := (2 : ENNReal)) (by norm_num) x).comp tendsto_finset_range)
   filter_upwards with k
   refine Set.mem_iUnion.2 ⟨k, ?_⟩
   exact ⟨fun i ↦ x i, realL2HeadEmbed_restrict k x⟩
@@ -85,29 +77,6 @@ noncomputable instance : SeparableSpace Y :=
     Y.continuousLinearEquivHilbert.symm.toHomeomorph
 
 end HalfGraph
-
-namespace X
-
-/-- The renormed dependent sum `XSpace` is separable. -/
-noncomputable instance : SeparableSpace XSpace :=
-  separableSpace_of_homeomorph
-    continuousLinearEquivHilbertSum.symm.toHomeomorph
-
-end X
-
-namespace XY
-
-/-- The Hilbert model of the direct sum is separable. -/
-noncomputable instance : SeparableSpace XYHilbertSpace :=
-  separableSpace_of_homeomorph
-    (WithLp.homeomorphProd 2 X.XHilbertSpace HalfGraph.HilbertSpace).symm
-
-/-- The concrete direct sum `X ⊕₂ Y` is separable. -/
-noncomputable instance : SeparableSpace XYSpace :=
-  separableSpace_of_homeomorph
-    continuousLinearEquivHilbertSum.symm.toHomeomorph
-
-end XY
 
 end
 

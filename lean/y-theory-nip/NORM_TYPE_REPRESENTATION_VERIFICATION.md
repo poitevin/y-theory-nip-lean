@@ -20,8 +20,14 @@ Names in this table are relative to `YTheoryNIP.WeakPairLimit`.
 | One subsequence works for every translation, with the exact maximum in the paper | `profileQ`, `limitQ_eq_abs`, `exists_translated_limits` |
 
 The lemma uses an arbitrary-universe countable linear order with a least
-element and no greatest element. The real Hilbert space is
-`OmittedColumn.Space I`, with the column at the least index omitted.
+element and no greatest element. The [full-space proof](YTheoryNIP/WeakPairLimitFullSpace.lean)
+gives `exists_fullSpace_translated_limits` on `StepThree.FullSpace I` as
+in Lemma 3.18. It projects to `OmittedColumn.Space I` using `omitLeastColumn`.
+The discarded column occurs in no ordered pair. Thus the projection preserves
+the seminorm, the extrema and the translated values. The theorem
+`weaklyNull_omitLeastColumn` supplies the weak convergence hypothesis for
+`Limits.b_bounds` and `Limits.a_bounds`.
+
 `InfiniteColumns I` is the subtype of columns with infinitely many
 predecessors. For each pair of limits, Lean stores the upper bound at
 `true` and the negative of the lower bound at `false`. The sign
@@ -69,7 +75,7 @@ form, and the following exact assertions.
 - `Representation.b_bounds` and `Representation.a_bounds` bound
   the magnitude of each of the four functions by `r₀`.
 
-## Build and axiom audit
+## Original build and axiom audit
 
 - `lake build` exited 0 with `Build completed successfully (8473 jobs).`
   Lean and Mathlib remain pinned to v4.29.1.

@@ -1,5 +1,6 @@
 import ContinuousLogic.Types.CountableSupport
 import ContinuousLogic.Elementary.StrongHomogeneity
+import Mathlib.SetTheory.Cardinal.HasCardinalLT
 
 /-!
 # Automorphisms, definable closure, and algebraic orbits

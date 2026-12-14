@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.Topology.Instances.NNReal.Lemmas
+import Mathlib.Topology.MetricSpace.Lipschitz
+import Mathlib.Topology.MetricSpace.Pseudo.Pi
 
 /-!
 # Explicit uniform-continuity moduli

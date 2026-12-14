@@ -1,4 +1,6 @@
 import ContinuousLogic.TruthValue
+import Mathlib.Topology.Order.Lattice
+import Mathlib.Topology.UniformSpace.HeineCantor
 
 /-!
 # Explicitly controlled semantic connectives

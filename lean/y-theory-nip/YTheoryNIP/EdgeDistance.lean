@@ -1,5 +1,6 @@
 import ContinuousLogic.TruthValue
 import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Data.Real.Sqrt
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-! The analytic distance and penalty arguments of Lemma 3.2. -/

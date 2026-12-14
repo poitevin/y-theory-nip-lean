@@ -1,3 +1,4 @@
+import Mathlib.Data.Rat.Encodable
 import Mathlib.Logic.Encodable.Pi
 import Mathlib.Tactic.DeriveEncodable
 import ContinuousLogic.Syntax.Formula

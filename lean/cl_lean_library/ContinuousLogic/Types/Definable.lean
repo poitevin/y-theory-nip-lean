@@ -1,4 +1,5 @@
 import ContinuousLogic.Types.QuantifierFree
+import Mathlib.Topology.ContinuousMap.Interval
 import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 
 /-!

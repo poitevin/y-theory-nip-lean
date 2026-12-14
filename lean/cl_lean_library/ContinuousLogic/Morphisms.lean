@@ -1,4 +1,5 @@
 import ContinuousLogic.FormulaContinuity
+import Mathlib.Topology.MetricSpace.Isometry
 
 /-!
 # Structure embeddings

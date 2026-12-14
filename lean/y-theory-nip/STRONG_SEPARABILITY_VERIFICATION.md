@@ -103,11 +103,9 @@ an equality of elementary embeddings on every rational ball.
 `NormTypeEnvelope.separable_types` puts all the types in the
 1-Lipschitz image of one separable unit ball. This uses classification and
 the embedding theorems in place of the manuscript's weak-limit formula and
-monotone-function parameterization. The auxiliary
-`lem:weak-pair-limit` and `prop:bounded-type-representation` have no
-Lean endpoints in this verification. The later
-[representation verification](NORM_TYPE_REPRESENTATION_VERIFICATION.md)
-proves both statements separately.
+monotone-function parameterization. The [representation verification](NORM_TYPE_REPRESENTATION_VERIFICATION.md)
+proves Lemma 3.18 and Proposition 3.19 separately. Both are available
+through `import YTheoryNIP`.
 
 For the lower bound, `NormTypeSeparation.test_norm` computes the two
 norms of the sum of a scaled row and a scaled column. The value is

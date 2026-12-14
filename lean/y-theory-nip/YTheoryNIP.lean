@@ -6,5 +6,6 @@ import YTheoryNIP.StrictOrderProperty
 import YTheoryNIP.FullNIP
 import YTheoryNIP.RelativePositions
 import YTheoryNIP.SignedFirstRowDistance
+import YTheoryNIP.WeakPairLimitFullSpace
 import YTheoryNIP.NormTypeRepresentation
 import YTheoryNIP.AuxiliaryCarrierReconstruction

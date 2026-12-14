@@ -355,6 +355,7 @@ def singletonExactFamily (formula : ParameterizedFormula L Parameters domain) :
     Fin 1 → ParameterizedFormulaCondition L Parameters domain :=
   fun _ ↦ formula.exact
 
+open scoped Classical in
 /-- The finite context containing one variable for every genuine named
 parameter occurrence of a formula. -/
 noncomputable def parameterVariableDomain

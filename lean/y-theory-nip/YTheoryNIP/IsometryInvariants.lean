@@ -57,7 +57,9 @@ theorem kernelComplete : CompleteSpace (kernel hE) := (kernel_closed hE).complet
 def kernelDimension : Cardinal.{u} :=
   @HilbertDimension.dimension (kernel hE) _ _ (kernelComplete hE)
 
-theorem kernel_separable [TopologicalSpace.SeparableSpace E] :
+/-- Separability of the intrinsic kernel in the complete model of Theorem 3.9. -/
+theorem kernel_separable {E : Type u} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
+    (hE : Theory.Models theoryY (banachModel E)) [TopologicalSpace.SeparableSpace E] :
     TopologicalSpace.SeparableSpace (kernel hE) := by
   let e := HilbertCarrier.continuousLinearEquiv (hE := hE)
   letI : TopologicalSpace.SeparableSpace (HilbertCarrier E hE) :=

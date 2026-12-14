@@ -1,7 +1,6 @@
 import Mathlib.Topology.Sequences
 import NormFormula.Examples.HalfGraph
 import NormFormula.ModelTheory.BoundedStability
-import NormFormula.ModelTheory.YNormLocalNIP
 
 /-!
 # Instability of the norm on `Y`
@@ -17,6 +16,9 @@ noncomputable section
 
 open Filter
 open scoped Topology
+
+/-- Translation followed by the actual ambient norm on `Y`. -/
+noncomputable def normPredicateTranslate (x y : Y) : ℝ := ‖x + y‖
 
 /-- The half-graph row sequence is uniformly bounded in `Y`. -/
 theorem halfGraphRow_bounded (i : ℕ) :

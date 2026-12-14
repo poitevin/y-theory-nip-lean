@@ -1,4 +1,6 @@
 import ContinuousLogic.Elementary.Homogeneity
+import Mathlib.Data.Fintype.Sets
+import Mathlib.Data.Fintype.Sigma
 
 /-!
 # Iterated partial-elementary parameter extensions
@@ -24,6 +26,7 @@ noncomputable section
 universe u v w x y z q
 
 open Cardinal
+open scoped Classical
 
 private theorem bridge_subst_symm_subst {A : Sort u} {first second : A}
     (motive : A → Sort v) (h : first = second) (value : motive second) :

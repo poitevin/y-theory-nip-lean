@@ -94,6 +94,8 @@ set_option pp.universes true
 #check YTheoryNIP.QuantifierElimination.expandedTheory_no_qe
 #check YTheoryNIP.StrictOrderProperty.theoryY_sop
 #check YTheoryNIP.WeakPairLimit.exists_translated_limits
+#check YTheoryNIP.WeakPairLimit.weaklyNull_omitLeastColumn
+#check YTheoryNIP.WeakPairLimit.exists_fullSpace_translated_limits
 #check YTheoryNIP.BoundedNormTypes.exists_representation
 #check YTheoryNIP.StrongSeparability.strong_types_classified
 #check YTheoryNIP.BoundedNormTypes.typesIso
@@ -277,6 +279,8 @@ set_option pp.universes true
 #print axioms YTheoryNIP.QuantifierElimination.expandedTheory_no_qe
 #print axioms YTheoryNIP.StrictOrderProperty.theoryY_sop
 #print axioms YTheoryNIP.WeakPairLimit.exists_translated_limits
+#print axioms YTheoryNIP.WeakPairLimit.weaklyNull_omitLeastColumn
+#print axioms YTheoryNIP.WeakPairLimit.exists_fullSpace_translated_limits
 #print axioms YTheoryNIP.BoundedNormTypes.exists_representation
 #print axioms YTheoryNIP.StrongSeparability.strong_types_classified
 #print axioms YTheoryNIP.BoundedNormTypes.typesIso

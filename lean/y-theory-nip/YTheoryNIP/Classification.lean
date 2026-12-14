@@ -1,6 +1,7 @@
 import YTheoryNIP.ElementaryUltrapower
 import YTheoryNIP.StepTwo
 import YTheoryNIP.StepFour
+import Mathlib.Analysis.Normed.Module.TransferInstance
 import Mathlib.Topology.Algebra.Module.Basic
 
 /-! Theorem 3.9: classification of the separable rational Banach-ball models. -/

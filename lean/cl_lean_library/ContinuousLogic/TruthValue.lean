@@ -1,4 +1,5 @@
 import ContinuousLogic.UniformContinuity
+import Mathlib.Topology.UnitInterval
 
 /-!
 # Truth values

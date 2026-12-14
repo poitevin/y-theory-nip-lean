@@ -29,9 +29,10 @@ public Lean signatures are listed below. Proof-route changes alone do
 not change the verdict.
 Banach-language statements use the actual closed rational ball sorts.
 The [combined audit](scripts/ManuscriptAxiomAudit.lean) prints the exact
-signatures and axiom reports for the library declarations. The
-[full-space weak-pair audit](scripts/WeakPairLimitFullSpaceAudit.lean)
-checks the passage to the full coordinate space in the supplement.
+signatures and axiom reports for the library declarations, including the
+[full-space proof of Lemma 3.18](YTheoryNIP/WeakPairLimitFullSpace.lean).
+A [short check](scripts/WeakPairLimitFullSpaceAudit.lean) recovers the
+bounds and monotonicity of the extrema using only `import YTheoryNIP`.
 Linked records give the detailed proof correspondences.
 
 ## Main manuscript
@@ -71,7 +72,7 @@ Linked records give the detailed proof correspondences.
 
 | Label | Public Lean endpoints | Alignment verdict | Evidence and scope | Record |
 | --- | --- | --- | --- | --- |
-| `lem:weak-pair-limit` (line 30) | `WeakPairLimit.exists_translated_limits` | **Equivalent** | The full-space audit uses `StepThree.fullHilbertIso` to project away the least column. It checks weak convergence after projection, equality of the seminorm and coefficient extrema, and the displayed limit for every full-space translation along the same strictly increasing subsequence. `Limits` gives boundedness and monotonicity through its companion lemmas. Lower extrema are stored with the opposite sign. The empty infinite-column term contributes zero. | [Full-space audit](scripts/WeakPairLimitFullSpaceAudit.lean) · [Limit data](NORM_TYPE_REPRESENTATION_VERIFICATION.md) |
+| `lem:weak-pair-limit` (line 30) | `WeakPairLimit.exists_fullSpace_translated_limits`, `WeakPairLimit.weaklyNull_omitLeastColumn`, `WeakPairLimit.exists_translated_limits` | **Equivalent** | The full-space proof uses `StepThree.fullHilbertIso` to project away the least column. It checks weak convergence after projection, equality of the seminorm and coefficient extrema, and the displayed limit for every full-space translation along the same strictly increasing subsequence. `Limits` gives boundedness and monotonicity through its companion lemmas. Lower extrema are stored with the opposite sign. The empty infinite-column term contributes zero. | [Lemma 3.18](YTheoryNIP/WeakPairLimitFullSpace.lean) · [Limit data](NORM_TYPE_REPRESENTATION_VERIFICATION.md) |
 | `prop:bounded-type-representation` (line 132) | `BoundedNormTypes.exists_representation` | **Equivalent** | The hypothesis uses the pointwise closure of the displayed unit-ball norm profiles. `Representation` contains y, r₀, κ, the monotone extrema and all three bounds, and gives the value at every unit-ball point using the corresponding Hilbert norm and translated coordinate profile. The statement applies on the original coordinate sum with independent universes for the order and Hilbert summand. | [Details](NORM_TYPE_REPRESENTATION_VERIFICATION.md) |
 | `thm:strong-types` (line 165) | `StrongSeparability.strong_types_coordinates`, `StrongSeparability.strong_types_classified`, `StrongSeparability.strong_types_orders`, `StrongSeparability.strong_types_separation`, `StrongSeparability.concrete_strong`, `StrongSeparability.concrete_exists_separated_extension`, `StrongSeparability.strong_types_criterion` | **Equivalent** | The criterion and separation bound apply on the original coordinate carrier with independent universes for the two summands. The type metric is the uniform distance on the pointwise-closed norm types. The two scatteredness equivalences give precisely the stated countability of lower sets. An embedding of ℚ into the block order yields continuum many types with pairwise distance at least √3 − √(3/2). | [Details](STRONG_SEPARABILITY_VERIFICATION.md) |
 
@@ -82,7 +83,7 @@ The audit compared the hypotheses, conclusion, and named maps of all
 declarations. There are 28 statements in the main manuscript and
 three in the supplement. All match. In their stated presentations,
 21 are equivalent and 10 have broader hypotheses or parameter ranges.
-The rows cite 94 distinct public library declarations, all covered by the
+The rows cite 96 distinct public library declarations, all covered by the
 combined signature and axiom audit. All seven carrier-universe flags
 identified in the earlier audit are resolved.
 
@@ -199,8 +200,13 @@ restricting those types to sentences.
 
 ## Preliminaries reused from norm_formula
 
-The concrete uniform convexity instance and the square-root-three
-norm comparison are in the pinned norm_formula package. The distinct
+The bundled subset supplies the uniform convexity instance and the
+square-root-three norm comparison. Its Banach ultrapower uses the
+bounded scalar ultralimit. The counting argument uses sparse order
+codes, the common-threshold IP pattern and exponential domination of
+polynomials. The four additional modules for the audit give the
+separability of `Y`, the double-limit definitions, the instability
+proof, and the geometric conclusions. The distinct
 iterated limits and instability of the norm translation are verified
 by `NormFormula.HalfGraph.Y.normPredicateTranslate_not_isStableOnBounded`.
 The combined audit includes that declaration and
@@ -250,7 +256,17 @@ also for an empty test family and needs no completeness of the
 inner-product space. The full NIP proof continues to use the code
 bounds directly.
 
-## Build and axiom audit
+## Current build and axiom audit
+
+The [build and both audit scripts](../../README.md#build-and-check)
+passed with Lean and Mathlib v4.29.1 on December 14, 2026. The combined
+script checked 184 declarations. All 182 signatures and axiom reports
+from the original combined audit agree with the archived output, including
+universe levels. The two additions are the full-space theorem of Lemma 3.18
+and the projection lemma for weakly null sequences. Both use only
+`propext`, `Classical.choice` and `Quot.sound`.
+
+## Original build and axiom audit
 
 The audit used Lean v4.29.1 and the dependency revisions in
 [`lake-manifest.json`](lake-manifest.json). The Mathlib checkout was

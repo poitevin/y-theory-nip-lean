@@ -2,6 +2,7 @@ import ContinuousLogic.Types.Realization
 import ContinuousLogic.Syntax.FiniteQuantification
 import ContinuousLogic.Elementary.ParameterExtension
 import ContinuousLogic.Elementary.RegularEnlargement
+import Mathlib.Algebra.Order.Monoid.Canonical.Basic
 import Mathlib.Topology.Order.Compact
 
 /-!

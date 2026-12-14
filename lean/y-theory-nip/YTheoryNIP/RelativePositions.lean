@@ -1,5 +1,6 @@
 import YTheoryNIP.RelativeGapCode
 import Mathlib.Data.Finset.Sort
+import Mathlib.Logic.Lemmas
 
 /-! The three-data partition of finite parameter sets from the manuscript. -/
 

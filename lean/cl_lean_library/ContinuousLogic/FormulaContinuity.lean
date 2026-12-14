@@ -1,4 +1,5 @@
 import ContinuousLogic.Syntax.Formula
+import Mathlib.Tactic.FinCases
 
 /-!
 # Structure-independent formula continuity
